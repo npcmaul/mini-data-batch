@@ -1,0 +1,22 @@
+{
+  "champion": "SoftVote_HGB2_GBC",
+  "dataset_sha256": "853d1f1432c831de8017897f0e90df6ebe4d6b0e5cff2087944fb57bdbe644e8",
+  "leakage_guarded": true,
+  "oof_roc_auc": 0.929977,
+  "seed": 42,
+  "test_metrics": {
+    "accuracy": 0.859705,
+    "accuracy_at_0_5": 0.868416,
+    "brier": 0.089606,
+    "f1": 0.719295,
+    "f1_at_0_5": 0.70264,
+    "log_loss": 0.281473,
+    "pr_auc": 0.822082,
+    "precision": 0.690279,
+    "recall": 0.750856,
+    "roc_auc": 0.926301
+  },
+  "test_size": 9758,
+  "threshold_f1_oof": 0.38,
+  "train_size": 39032
+}

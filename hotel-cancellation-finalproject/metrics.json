@@ -1,0 +1,301 @@
+{
+  "artifact_bytes": 689892,
+  "artifact_file": "hotel_cancellation_model.joblib",
+  "bootstrap_95_ci": {
+    "f1": [
+      0.7176,
+      0.7381
+    ],
+    "pr_auc": [
+      0.7902,
+      0.8111
+    ],
+    "precision": [
+      0.6659,
+      0.6915
+    ],
+    "recall": [
+      0.7719,
+      0.7962
+    ],
+    "roc_auc": [
+      0.9068,
+      0.9159
+    ]
+  },
+  "champion_model": "XGBoost (tuned)",
+  "counterfactual_leakage_test_passed": true,
+  "cv_comparison": {
+    "Dummy (prior)": {
+      "oof_brier": 0.199751,
+      "oof_f1_at_0_5": 0.0,
+      "oof_f1_at_threshold": 0.432402,
+      "oof_pr_auc": 0.275829,
+      "oof_precision_at_threshold": 0.275838,
+      "oof_recall_at_threshold": 1.0,
+      "oof_roc_auc": 0.499979,
+      "threshold_oof": 0.15
+    },
+    "Logistic Regression": {
+      "oof_brier": 0.134886,
+      "oof_f1_at_0_5": 0.583935,
+      "oof_f1_at_threshold": 0.650516,
+      "oof_pr_auc": 0.682981,
+      "oof_precision_at_threshold": 0.579742,
+      "oof_recall_at_threshold": 0.740973,
+      "oof_roc_auc": 0.853297,
+      "threshold_oof": 0.32
+    },
+    "Random Forest": {
+      "oof_brier": 0.124332,
+      "oof_f1_at_0_5": 0.60699,
+      "oof_f1_at_threshold": 0.703617,
+      "oof_pr_auc": 0.763777,
+      "oof_precision_at_threshold": 0.665429,
+      "oof_recall_at_threshold": 0.746455,
+      "oof_roc_auc": 0.892598,
+      "threshold_oof": 0.36
+    },
+    "XGBoost": {
+      "oof_brier": 0.111061,
+      "oof_f1_at_0_5": 0.684806,
+      "oof_f1_at_threshold": 0.714936,
+      "oof_pr_auc": 0.783573,
+      "oof_precision_at_threshold": 0.673963,
+      "oof_recall_at_threshold": 0.761214,
+      "oof_roc_auc": 0.903342,
+      "threshold_oof": 0.37
+    },
+    "XGBoost (tuned)": {
+      "oof_brier": 0.108427,
+      "oof_f1_at_0_5": 0.693485,
+      "oof_f1_at_threshold": 0.7216,
+      "oof_pr_auc": 0.79248,
+      "oof_precision_at_threshold": 0.677158,
+      "oof_recall_at_threshold": 0.772284,
+      "oof_roc_auc": 0.907527,
+      "threshold_oof": 0.37
+    }
+  },
+  "dataset_file": "hotels.csv",
+  "dataset_sha256": "7c2ae42a7353905ea136e5c2287f17c92c5435826598bfbb8491c6f0c7b1fc06",
+  "dropped_leakage_columns": [
+    "reservation_status",
+    "reservation_status_date",
+    "assigned_room_type",
+    "arrival_date_year",
+    "company",
+    "lead_time_bucket",
+    "prev_cancel_grp"
+  ],
+  "feature_columns": [
+    "lead_time",
+    "deposit_type",
+    "previous_cancellations",
+    "is_repeated_guest",
+    "total_of_special_requests",
+    "hotel",
+    "arrival_date_month",
+    "arrival_date_week_number",
+    "arrival_date_day_of_month",
+    "stays_in_weekend_nights",
+    "stays_in_week_nights",
+    "adults",
+    "children",
+    "babies",
+    "meal",
+    "country",
+    "market_segment",
+    "distribution_channel",
+    "previous_bookings_not_canceled",
+    "reserved_room_type",
+    "booking_changes",
+    "agent",
+    "days_in_waiting_list",
+    "customer_type",
+    "adr",
+    "required_car_parking_spaces",
+    "total_stay",
+    "total_guests",
+    "is_family"
+  ],
+  "feature_count": 29,
+  "fitted_num_mean_sample": [
+    79.251672,
+    0.030796,
+    0.039185,
+    0.707383,
+    26.798927
+  ],
+  "fitted_num_median_sample": [
+    49.0,
+    0.0,
+    0.0,
+    1.0,
+    27.0
+  ],
+  "leakage_guarded": true,
+  "prediction_sha256": "b9d13e31a5352c66702e052e9ea79b82d0c7326d2a5d8d6336837cfb24280d78",
+  "roundtrip_exact_match": true,
+  "roundtrip_max_proba_diff": 0.0,
+  "seed": 42,
+  "slice_metrics": {
+    "customer_type": {
+      "Contract": {
+        "cancel_rate": 0.1544,
+        "count": 641,
+        "f1": 0.8384,
+        "precision": 0.7385,
+        "recall": 0.9697,
+        "roc_auc": 0.9852
+      },
+      "Group": {
+        "cancel_rate": 0.0877,
+        "count": 114,
+        "f1": 0.7619,
+        "precision": 0.7273,
+        "recall": 0.8,
+        "roc_auc": 0.975
+      },
+      "Transient": {
+        "cancel_rate": 0.3026,
+        "count": 14267,
+        "f1": 0.7294,
+        "precision": 0.6791,
+        "recall": 0.7878,
+        "roc_auc": 0.9019
+      },
+      "Transient-Party": {
+        "cancel_rate": 0.1459,
+        "count": 2173,
+        "f1": 0.6585,
+        "precision": 0.6399,
+        "recall": 0.6782,
+        "roc_auc": 0.9252
+      }
+    },
+    "deposit_type": {
+      "No Deposit": {
+        "cancel_rate": 0.2673,
+        "count": 16963,
+        "f1": 0.7163,
+        "precision": 0.6659,
+        "recall": 0.775,
+        "roc_auc": 0.9074
+      },
+      "Non Refund": {
+        "cancel_rate": 0.9571,
+        "count": 210,
+        "f1": 0.9926,
+        "precision": 0.9901,
+        "recall": 0.995,
+        "roc_auc": 0.9978
+      },
+      "Refundable": {
+        "cancel_rate": 0.3636,
+        "count": 22,
+        "f1": 0.8571,
+        "precision": 1.0,
+        "recall": 0.75,
+        "roc_auc": 1.0
+      }
+    },
+    "hotel": {
+      "City Hotel": {
+        "cancel_rate": 0.3034,
+        "count": 10382,
+        "f1": 0.7142,
+        "precision": 0.6684,
+        "recall": 0.7667,
+        "roc_auc": 0.8913
+      },
+      "Resort Hotel": {
+        "cancel_rate": 0.2338,
+        "count": 6813,
+        "f1": 0.7532,
+        "precision": 0.6971,
+        "recall": 0.8192,
+        "roc_auc": 0.9382
+      }
+    },
+    "market_segment": {
+      "Aviation": {
+        "cancel_rate": 0.1837,
+        "count": 49,
+        "f1": 0.7826,
+        "precision": 0.6429,
+        "recall": 1.0,
+        "roc_auc": 0.9361
+      },
+      "Complementary": {
+        "cancel_rate": 0.2177,
+        "count": 124,
+        "f1": 0.2424,
+        "precision": 0.6667,
+        "recall": 0.1481,
+        "roc_auc": 0.7278
+      },
+      "Corporate": {
+        "cancel_rate": 0.1315,
+        "count": 783,
+        "f1": 0.4643,
+        "precision": 0.6,
+        "recall": 0.3786,
+        "roc_auc": 0.8588
+      },
+      "Direct": {
+        "cancel_rate": 0.1398,
+        "count": 2332,
+        "f1": 0.4507,
+        "precision": 0.5735,
+        "recall": 0.3712,
+        "roc_auc": 0.8406
+      },
+      "Groups": {
+        "cancel_rate": 0.2816,
+        "count": 902,
+        "f1": 0.8696,
+        "precision": 0.8364,
+        "recall": 0.9055,
+        "roc_auc": 0.9783
+      },
+      "Offline TA/TO": {
+        "cancel_rate": 0.1447,
+        "count": 2736,
+        "f1": 0.7475,
+        "precision": 0.6634,
+        "recall": 0.8561,
+        "roc_auc": 0.966
+      },
+      "Online TA": {
+        "cancel_rate": 0.3533,
+        "count": 10269,
+        "f1": 0.7416,
+        "precision": 0.6764,
+        "recall": 0.8208,
+        "roc_auc": 0.8881
+      }
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.83786,
+    "accuracy_at_0_5": 0.846467,
+    "brier": 0.106373,
+    "f1": 0.727415,
+    "f1_at_0_5": 0.704102,
+    "log_loss": 0.32908,
+    "pr_auc": 0.80095,
+    "precision": 0.678213,
+    "precision_at_0_5": 0.751615,
+    "recall": 0.784314,
+    "recall_at_0_5": 0.662239,
+    "roc_auc": 0.911311,
+    "train_roc_auc": 0.93119,
+    "train_test_auc_gap": 0.019879
+  },
+  "test_positives": 4743,
+  "test_size": 17195,
+  "threshold": 0.37,
+  "train_positives": 18971,
+  "train_size": 68776
+}

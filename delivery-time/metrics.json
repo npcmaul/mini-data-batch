@@ -1,0 +1,55 @@
+{
+  "artifact_size_kb": 523.0,
+  "best_round": true,
+  "best_w_l1": 0.65,
+  "brief_target_mae": 5.0,
+  "brief_target_met": false,
+  "cv_oof_mae": 5.6402,
+  "dataset_sha256": "2f918f5828bfd7faa375b973eab04d08aa0f62f4e9a80b9b739869bf505f643a",
+  "dummy_test_mae": 7.5024,
+  "feature_cols": [
+    "Delivery_person_Age",
+    "Delivery_person_Ratings",
+    "deg_step",
+    "distance_km",
+    "is_median_imputed_proxy",
+    "is_bad_age_rating",
+    "age_rating_ratio",
+    "is_motorcycle",
+    "Type_of_vehicle"
+  ],
+  "feature_set": "compact",
+  "gkf_mae": 5.6519,
+  "l1_best_params": {
+    "est__l2_regularization": 0.5,
+    "est__learning_rate": 0.03,
+    "est__max_depth": 6,
+    "est__max_iter": 400,
+    "est__max_leaf_nodes": 15,
+    "est__min_samples_leaf": 40
+  },
+  "l2_best_params": {
+    "est__l2_regularization": 2.0,
+    "est__learning_rate": 0.08,
+    "est__max_depth": 8,
+    "est__max_iter": 600,
+    "est__max_leaf_nodes": 31,
+    "est__min_samples_leaf": 40
+  },
+  "leakage_guarded": true,
+  "ridge_test_mae": 6.272,
+  "rows_clean": 45581,
+  "rows_raw": 45593,
+  "seed": 42,
+  "test_bias_min": -0.3508,
+  "test_mae": 5.6253,
+  "test_mae_ci95": [
+    5.5359,
+    5.7206
+  ],
+  "test_mape_pct": 24.68,
+  "test_r2": 0.397,
+  "test_rmse": 7.217,
+  "test_size": 9117,
+  "train_size": 36464
+}

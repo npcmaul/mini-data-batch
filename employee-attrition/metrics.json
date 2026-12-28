@@ -1,0 +1,75 @@
+{
+  "bootstrap_95_ci": {
+    "f1": [
+      0.3523,
+      0.5243
+    ],
+    "pr_auc": [
+      0.4496,
+      0.7419
+    ],
+    "precision": [
+      0.2222,
+      0.3684
+    ],
+    "recall": [
+      0.7674,
+      0.9608
+    ],
+    "roc_auc": [
+      0.765,
+      0.9047
+    ]
+  },
+  "cv_metrics": {
+    "brier": 0.0854,
+    "pr_auc": 0.6881,
+    "roc_auc": 0.8529,
+    "roc_auc_std": 0.0281,
+    "train_cv_auc_gap": 0.055
+  },
+  "dataset_sha256": "a5c31e38bd7fafc9bc333884eb181b06b41b8e5e488e8f7ccb27199fb3be7659",
+  "leakage_guarded": true,
+  "model_name": "SoftVote (LR+MLP+SVC)",
+  "oof_metrics": {
+    "brier": 0.0843,
+    "f1": 0.4303,
+    "pr_auc": 0.6888,
+    "precision": 0.2877,
+    "recall": 0.8526,
+    "roc_auc": 0.855
+  },
+  "prediction_sha256": "d01828cbe59a37eecb03e1ed08aa75fad6ac2cc6a3a7e455810ca8578ab9259e",
+  "seed": 42,
+  "slice_recall": {
+    "Department": {
+      "Human Resources": 1.0,
+      "Research & Development": 0.7931,
+      "Sales": 1.0
+    },
+    "Gender": {
+      "Female": 0.8125,
+      "Male": 0.9032
+    },
+    "OverTime": {
+      "No": 0.7059,
+      "Yes": 0.9667
+    }
+  },
+  "test_metrics": {
+    "accuracy": 0.6429,
+    "brier": 0.0955,
+    "f1": 0.4385,
+    "pr_auc": 0.5931,
+    "precision": 0.2929,
+    "recall": 0.8723,
+    "roc_auc": 0.8366,
+    "train_auc": 0.9019,
+    "train_test_auc_gap": 0.0653
+  },
+  "test_positives": 47,
+  "test_size": 294,
+  "threshold": 0.075,
+  "train_positives": 190,
+  "train_size": 1176
+}

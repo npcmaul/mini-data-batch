@@ -1,0 +1,76 @@
+{
+  "champion_model": "Tuned GBC",
+  "cv_5fold": {
+    "accuracy": 0.9365,
+    "f1": 0.9412,
+    "log_loss": 0.15,
+    "pr_auc": 0.9643,
+    "precision": 0.9432,
+    "recall": 0.9393,
+    "roc_auc": 0.9755
+  },
+  "dataset_sha256": "63c48bfee1957f91929e7abca11f32b3f6fe6923b08ef6c6e55501dacfc6911d",
+  "feature_set": "lean_plus_flags",
+  "features": [
+    "membership_category",
+    "points_in_wallet",
+    "feedback",
+    "avg_transaction_value",
+    "days_since_last_login",
+    "avg_time_spent",
+    "avg_frequency_login_days",
+    "age",
+    "past_complaint",
+    "complaint_status",
+    "login_days_missing",
+    "tenure_days",
+    "is_positive_feedback",
+    "is_high_txn"
+  ],
+  "leakage_guarded": true,
+  "random_state": 42,
+  "test_ci_95": {
+    "Accuracy": [
+      0.9312,
+      0.9419
+    ],
+    "F1-Score": [
+      0.9358,
+      0.9459
+    ],
+    "Precision": [
+      0.9401,
+      0.9537
+    ],
+    "ROC-AUC": [
+      0.9718,
+      0.9793
+    ],
+    "Recall": [
+      0.9275,
+      0.9423
+    ]
+  },
+  "test_cost_opt_5pct": {
+    "accuracy": 0.9273,
+    "f1": 0.937,
+    "precision": 0.882,
+    "recall": 0.9993
+  },
+  "test_max_f1": {
+    "accuracy": 0.9365,
+    "brier": 0.0425,
+    "f1": 0.9409,
+    "log_loss": 0.1497,
+    "pr_auc": 0.9629,
+    "precision": 0.9469,
+    "recall": 0.935,
+    "roc_auc": 0.9756
+  },
+  "test_rows": 7399,
+  "thresholds": {
+    "cost_opt_5pct": 0.225,
+    "max_f1": 0.5
+  },
+  "train_rows": 29593
+}

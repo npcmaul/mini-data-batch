@@ -1,0 +1,46 @@
+{
+  "clean_rows": 194933,
+  "cutoff_utc": "2014-02-18 16:57:00+00:00",
+  "dataset_sha256": "31794fd25db2fb910c564f920b7ea2264c84483354346e6250a47948c6f2ff1c",
+  "leakage_guarded": true,
+  "metrics": {
+    "mae": 1.76364,
+    "mae_ci95": [
+      1.731578,
+      1.799462
+    ],
+    "mape_pct": 15.386199,
+    "r2": 0.878548,
+    "rmse": 3.828191,
+    "rmse_ci95": [
+      3.464691,
+      4.250937
+    ]
+  },
+  "model": {
+    "best_cfg": {
+      "l2": 1.0,
+      "leaves": 127.0,
+      "lr": 0.04,
+      "min_leaf": 30.0,
+      "w_post": 1.0
+    },
+    "blend_weights": {
+      "ExtraTrees_W": 0.0,
+      "HistGBR_L2_W": 0.35,
+      "HistGBR_Log1p_W": 0.25,
+      "HistGBR_Poisson_W": 0.4
+    },
+    "n_features": 41,
+    "name": "Final_Weighted_Blend"
+  },
+  "seed": 42,
+  "test_size": 38987,
+  "train_preprocessing_stats": {
+    "haversine_km_median": 2.148217,
+    "max_fare_train": 200.0,
+    "min_fare_bound": 2.5,
+    "post_sep2012_share": 0.284336
+  },
+  "train_size": 155946
+}

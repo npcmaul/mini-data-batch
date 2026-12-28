@@ -1,0 +1,23 @@
+{
+  "dataset_file": "tourism.csv",
+  "dataset_sha256": "e48e23a4e6971b3c0db32a1c97123dd1db1335d20e4aafaebd75c68614ed4c77",
+  "holdout_test_metrics": {
+    "dummy_mean_mae": 0.4682,
+    "dummy_median_mae": 0.42,
+    "mae": 0.282,
+    "r2": 0.3292,
+    "rmse": 0.4337,
+    "spearman_rho": 0.7531
+  },
+  "leakage_guarded": true,
+  "seed": 42,
+  "test_size": 10,
+  "train_cv_5x10": {
+    "mae": 0.3509,
+    "r2": 0.1038,
+    "rmse": 0.5197
+  },
+  "train_size": 39,
+  "unlabeled_rows_scored": 12,
+  "winner_model": "SVR_rbf (A_Type)"
+}

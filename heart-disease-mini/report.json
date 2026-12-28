@@ -1,0 +1,51 @@
+{
+  "chosen_threshold": 0.45,
+  "cv_roc_auc_mean": 0.922032,
+  "dataset_sha256": "e31e52eb5ee890c1a11a3baef3df95e8174718d5b94b0a8b77665ec3c07328ff",
+  "leakage_guarded": true,
+  "raw_rows": 303,
+  "seed": 42,
+  "selected_model": "SoftVote_Ensemble",
+  "test_metrics_chosen_thr": {
+    "accuracy": 0.786885,
+    "brier": 0.134112,
+    "f1": 0.821918,
+    "pr_auc": 0.91444,
+    "precision": 0.75,
+    "recall": 0.909091,
+    "roc_auc": 0.897186
+  },
+  "test_metrics_default_050": {
+    "accuracy": 0.803279,
+    "brier": 0.134112,
+    "f1": 0.833333,
+    "pr_auc": 0.91444,
+    "precision": 0.769231,
+    "recall": 0.909091,
+    "roc_auc": 0.897186
+  },
+  "test_size": 61,
+  "train_num_means": {
+    "age": 54.340249,
+    "chol": 244.298755,
+    "oldpeak": 1.070954,
+    "thalach": 150.070539,
+    "trestbps": 131.448133
+  },
+  "train_num_medians": {
+    "age": 56.0,
+    "chol": 240.0,
+    "oldpeak": 0.8,
+    "thalach": 152.0,
+    "trestbps": 130.0
+  },
+  "train_num_scales": {
+    "age": 9.201321,
+    "chol": 48.006245,
+    "oldpeak": 1.203757,
+    "thalach": 22.041436,
+    "trestbps": 17.951017
+  },
+  "train_size": 241,
+  "unique_rows": 302
+}

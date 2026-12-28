@@ -1,0 +1,26 @@
+{
+  "dataset_file": "housing.csv",
+  "dataset_sha256": "8a3727f4cf54ac1a327f69b1d5b4db54c5834ea81c6e4efc0d163300022a685e",
+  "dummy_baseline_test": {
+    "mae": 90806.79,
+    "r2": -0.0,
+    "rmse": 114165.27
+  },
+  "holdout_test_metrics": {
+    "mae": 27638.94,
+    "r2": 0.8628,
+    "rmse": 42283.36
+  },
+  "leakage_guarded": true,
+  "model_file": "house_prices_model.joblib",
+  "model_type": "VotingRegressor (HistGradientBoostingRegressor + ExtraTreesRegressor, weights=3:1)",
+  "seed": 42,
+  "test_size": 4128,
+  "train_cv_5fold": {
+    "r2_mean": 0.8526,
+    "r2_std": 0.0054,
+    "rmse_mean": 44407.19,
+    "rmse_std": 775.74
+  },
+  "train_size": 16512
+}

@@ -1,0 +1,35 @@
+{
+  "artifact_bytes": 4757,
+  "best_feature_set": "num_4+grade+extra+parent_ohe+assign2",
+  "best_model": "Ridge",
+  "clip_0_100": true,
+  "dataset_sha256": {
+    "student_performance_combined.csv": "9992e3e339e898ccbf997e38b0a9da1df13eb5d3c67d220bbe7065f3ec7f92f3",
+    "student_profile.csv": "ff47fd39d4d1f08a2759d78f8a0872d474f69df6c6142fc1c5f8503fb6c6c8cc",
+    "study_habits_performance.csv": "5bd21b9d418b0ea462b3ce573954917d07c6fc34eeb2a091a8dac134d127bbf2"
+  },
+  "dummy_test_rmse": 8.707136,
+  "fitted_num_mean": [
+    2.813125,
+    87.770625,
+    7.005625,
+    10.99375
+  ],
+  "fitted_num_scale": [
+    1.1252289698,
+    7.4315761861,
+    1.0339394854,
+    0.8477682098
+  ],
+  "leakage_guarded": true,
+  "roundtrip_max_diff": 0.0,
+  "scenario_ood_flags": 0,
+  "scenario_preds_in_bounds": true,
+  "seed": 42,
+  "test_mae": 6.205373,
+  "test_r2": 0.244632,
+  "test_resid_std": 7.650187,
+  "test_rmse": 7.555143,
+  "test_size": 40,
+  "train_size": 160
+}

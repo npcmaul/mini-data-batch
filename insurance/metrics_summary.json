@@ -1,0 +1,13 @@
+{
+  "dataset_sha256": "505c1cbc2e63d0363bac59501563df2530aadf4cdb9cfee226f4ef32f5468281",
+  "leakage_guarded": true,
+  "primary_model": "FE + Ridge (tuned)",
+  "rows_clean": 1337,
+  "rows_raw": 1338,
+  "seed": 42,
+  "test_mae": 2005.1751,
+  "test_r2": 0.9215,
+  "test_rmse": 3364.4892,
+  "test_size": 268,
+  "train_size": 1069
+}
